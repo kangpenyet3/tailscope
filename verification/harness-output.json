@@ -1,0 +1,154 @@
+{
+  "startedAt": "2026-12-02T03:44:51.198Z",
+  "endpoints": {
+    "CG /coins/markets (majors)": {
+      "ok": true,
+      "ms": 1439,
+      "problems": [],
+      "sample": "[{\"id\":\"solana\",\"symbol\":\"sol\",\"name\":\"Solana\",\"image\":\"https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756\",\"current_price\":72.17,\"market_cap\":42770179880,\"market_cap_rank\":7,\"fully_diluted_valuation\":46085391254,\"total_volume\":2171660599,\"high_24h\":73.98,\"low_24h\":72.06,\"price_change_24h\":-1.6112207393204443,\"price_change_percentage_24h\":-2.11727,\"market_cap_change_24h\":-950749469.6453171,\"market_cap_change_percentage_24h\":-2.17459,\"circulating_supply\":592595189.497"
+    },
+    "GT /networks/solana/trending_pools": {
+      "ok": true,
+      "ms": 957,
+      "problems": [],
+      "sample": "{\"data\":[{\"id\":\"solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr\",\"type\":\"pool\",\"attributes\":{\"base_token_price_usd\":\"0.0146242528842896798538454688818185017639230223485930482160590855\",\"base_token_price_native_currency\":\"0.000202986619846695\",\"quote_token_price_usd\":\"72.285592828060417356763052392815973413782217915\",\"quote_token_price_native_currency\":\"1.0\",\"base_token_price_quote_token\":\"0.0002029866198\",\"quote_token_price_base_token\":\"4926.433085862\",\"address\":\"Fe7bpDYCs74GqiCUF14HwgUMToPK"
+    },
+    "GT /networks/solana/new_pools": {
+      "ok": true,
+      "ms": 370,
+      "problems": [],
+      "sample": "{\"data\":[{\"id\":\"solana_GaC5EvNSLJn2abK7bRqkgieEKrTB14jZYPskAnF74fwP\",\"type\":\"pool\",\"attributes\":{\"base_token_price_usd\":\"0.00000203132497221046260405204407664372845365475879758811871085895296\",\"base_token_price_native_currency\":\"0.0000000280197718113828\",\"quote_token_price_usd\":\"72.316884335314887324475110213371234617120372036\",\"quote_token_price_native_currency\":\"1.0\",\"base_token_price_quote_token\":\"0.00000002801977181\",\"quote_token_price_base_token\":\"35689084.3626984\",\"address\":\"GaC5EvNSLJn2ab"
+    },
+    "GT /search/pools?query=bonk": {
+      "ok": true,
+      "ms": 426,
+      "problems": [],
+      "sample": "{\"data\":[{\"id\":\"solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777\",\"type\":\"pool\",\"attributes\":{\"base_token_price_usd\":\"0.00000214419851365526925022076484585681428540971328279057276797705944\",\"base_token_price_native_currency\":\"0.0000000295862088512029\",\"quote_token_price_usd\":\"1.0009517850294917165622998273829071968680000142612614293268836\",\"quote_token_price_native_currency\":\"0.0138494962089947\",\"base_token_price_quote_token\":\"0.000002136266071\",\"quote_token_price_base_token\":\"468106.48429636"
+    },
+    "GT /tokens/{address}/info": {
+      "ok": true,
+      "ms": 11253,
+      "problems": [],
+      "sample": "{\"data\":{\"id\":\"solana_2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM\",\"type\":\"token\",\"attributes\":{\"address\":\"2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM\",\"name\":\"Claudia\",\"symbol\":\"CLAUDIA\",\"decimals\":6,\"image_url\":\"https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808\",\"image\":{\"thumb\":\"https://coin-images.coingecko.com/coins/images/102179377/thumb/claudia.png?1795766808\",\"small\":\"https://coin-images.coingecko.com/coins/images/102179377/small/claudia.png?17957668"
+    },
+    "GT /tokens/{address}/pools (fallback)": {
+      "ok": true,
+      "ms": 760,
+      "problems": [],
+      "sample": "{\"data\":[{\"id\":\"solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr\",\"type\":\"pool\",\"attributes\":{\"base_token_price_usd\":\"0.01467061515\",\"base_token_price_native_currency\":\"0.000202986619846695\",\"quote_token_price_usd\":\"72.273219869717321233671914781472045486872112529\",\"quote_token_price_native_currency\":\"1.0\",\"base_token_price_quote_token\":\"0.0002029866198\",\"quote_token_price_base_token\":\"4926.433085862\",\"address\":\"Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr\",\"name\":\"CLAUDIA / SOL\",\"pool_create"
+    },
+    "GT /pools/{address}?include=...": {
+      "ok": true,
+      "ms": 745,
+      "problems": [],
+      "sample": "{\"data\":{\"id\":\"solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr\",\"type\":\"pool\",\"attributes\":{\"base_token_price_usd\":\"0.0146072376225089598563895781679640420250199022410525821897257588\",\"base_token_price_native_currency\":\"0.000202751002288861\",\"quote_token_price_usd\":\"72.310180727238578434315342109569716171980591766\",\"quote_token_price_native_currency\":\"1.0\",\"base_token_price_quote_token\":\"0.0002027510023\",\"quote_token_price_base_token\":\"4932.158108769\",\"address\":\"Fe7bpDYCs74GqiCUF14HwgUMToPKV"
+    },
+    "GT /pools/{address}/ohlcv/day": {
+      "ok": true,
+      "ms": 627,
+      "problems": [],
+      "sample": "{\"data\":{\"id\":\"5e0f5f5a-9fb1-479f-bc41-1bf0ded2230b\",\"type\":\"ohlcv_request_response\",\"attributes\":{\"ohlcv_list\":[[1796169600,0.013412317486640008,0.015004723803250252,0.012371729779153413,0.01460723762250896,536374.209704364],[1796083200,0.0071490100734635485,0.023933557883980546,0.006561199130913382,0.013412317486640008,9476105.266838023],[1795996800,0.007863063775740265,0.008125367392783217,0.006574312070290192,0.0071490100734635485,398071.9761798268],[1795910400,0.006514843906505877,0.0088332"
+    },
+    "GT /pools/{address}/trades": {
+      "ok": true,
+      "ms": 910,
+      "problems": [],
+      "sample": "{\"data\":[{\"id\":\"solana_476421799_2VSNQipyVqEhJ3msASS9Uwzcqc9ckKu23yPzy6SqQgh49xwNttHAtDhBmcAuNUeB5PcWBAEX7EKbLTwq8G49KVMV_11_1796183105\",\"type\":\"trade\",\"attributes\":{\"block_number\":476421799,\"block_timestamp\":\"2026-12-02T03:44:18Z\",\"tx_hash\":\"2VSNQipyVqEhJ3msASS9Uwzcqc9ckKu23yPzy6SqQgh49xwNttHAtDhBmcAuNUeB5PcWBAEX7EKbLTwq8G49KVMV\",\"tx_from_address\":\"AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51\",\"kind\":\"sell\",\"from_token_address\":\"2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM\",\"to_token_address\":\""
+    },
+    "GT /simple/.../token_price/{address}": {
+      "ok": true,
+      "ms": 11516,
+      "problems": [],
+      "sample": "{\"data\":{\"id\":\"f9e17420-0b30-46e9-80df-cb7ecf1a18ac\",\"type\":\"simple_token_price\",\"attributes\":{\"token_prices\":{\"2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM\":\"0.0145766616701140974429520490842476909378278395544115774407779896\"},\"h24_price_change_percentage\":{\"2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM\":\"96.3914941667\"}}}}"
+    }
+  },
+  "tailScoreSamples": [
+    {
+      "pool": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "price": "0.0146242528842896798538454688818185017639230223485930482160590855",
+      "vol24h": "9914906.14675519",
+      "fdv": "13881510.9041386",
+      "reserve": "590937.9627",
+      "score": 76.7,
+      "label": "Strong",
+      "components": [
+        "momentum=25.0/25",
+        "liquidity=5.3/25",
+        "buysell=19.4/20",
+        "activity=15.0/15",
+        "age=12.0/15"
+      ]
+    },
+    {
+      "pool": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "name": "TRUMP / USDC",
+      "price": "0.81157380207477596718302623435847732027769918740621546912716989",
+      "vol24h": "9490225.66567556",
+      "fdv": "811578728.475977",
+      "reserve": "3648791.7242",
+      "score": 70.3,
+      "label": "Watch",
+      "components": [
+        "momentum=25.0/25",
+        "liquidity=0.6/25",
+        "buysell=17.7/20",
+        "activity=15.0/15",
+        "age=12.0/15"
+      ]
+    },
+    {
+      "pool": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "name": "USELESS / SOL",
+      "price": "0.089856107623728631306876520343140170658767187250945018910587632",
+      "vol24h": "1777397.02585151",
+      "fdv": "89816274.499266",
+      "reserve": "2619884.3842",
+      "score": 73.4,
+      "label": "Watch",
+      "components": [
+        "momentum=25.0/25",
+        "liquidity=3.6/25",
+        "buysell=17.7/20",
+        "activity=15.0/15",
+        "age=12.0/15"
+      ]
+    },
+    {
+      "pool": "solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "name": "STONK / SOL",
+      "price": "0.0407595616521850542076134358080311458964732697386179722669569931",
+      "vol24h": "6720119.30250935",
+      "fdv": "31233828.2803056",
+      "reserve": "403071.0056",
+      "score": 70.8,
+      "label": "Watch",
+      "components": [
+        "momentum=25.0/25",
+        "liquidity=1.6/25",
+        "buysell=17.2/20",
+        "activity=15.0/15",
+        "age=12.0/15"
+      ]
+    },
+    {
+      "pool": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "name": "CATE / SOL",
+      "price": "0.0207168028736735047432698342690296248201213296357997139574995526",
+      "vol24h": "1603097.15195158",
+      "fdv": "19973887.2692064",
+      "reserve": "1424438.4451",
+      "score": 80.7,
+      "label": "Strong",
+      "components": [
+        "momentum=25.0/25",
+        "liquidity=8.9/25",
+        "buysell=19.7/20",
+        "activity=15.0/15",
+        "age=12.0/15"
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-02T03:45:20.208Z",
+  "failures": 0
+}

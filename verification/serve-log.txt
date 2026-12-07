@@ -1,0 +1,8 @@
+index.html: 200 (4839 bytes)
+css/style.css: 200 (6244 bytes)
+js/config.js: 200 (1892 bytes)
+js/api.js: 200 (4376 bytes)
+js/tailScore.js: 200 (4891 bytes)
+js/app.js: 200 (20532 bytes)
+attribution occurrences in index.html: 8
+missing file: 404
