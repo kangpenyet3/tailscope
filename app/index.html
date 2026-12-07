@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TailScope — Solana Long-Tail Token Analytics</title>
+<meta name="description" content="TailScope: analytics for Solana long-tail tokens — trending pools, fresh launches, deep-dives and a transparent Tail Score. Data by CoinGecko API.">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">◎ TailScope</div>
+    <div class="tagline">Solana long-tail token analytics — trending, fresh launches &amp; deep-dives</div>
+  </div>
+  <div class="top-actions">
+    <span id="sol-price" class="sol-price">—</span>
+    <span id="sol-change" class="chg">—</span>
+    <span class="sol-label">SOL / USD</span>
+    <button id="refresh-btn" class="btn">↻ Refresh</button>
+    <span id="countdown" class="sub">Auto-refresh in 60s</span>
+  </div>
+</header>
+
+<main>
+  <section class="card" aria-label="Market overview">
+    <h2>Market Overview <span class="attr">Data by CoinGecko API</span></h2>
+    <div id="market-strip" class="market-strip">
+      <div class="alert loading">Loading market overview…</div>
+    </div>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="trending" role="tab">🔥 Trending Now</button>
+    <button class="tab-btn" data-tab="fresh" role="tab">🆕 Fresh Launches</button>
+    <button class="tab-btn" data-tab="search" role="tab">🔍 Token Deep-Dive</button>
+    <button class="tab-btn" data-tab="watchlist" role="tab">★ Watchlist</button>
+  </nav>
+
+  <section id="tab-trending" class="tab-panel card">
+    <h2>Trending Now <span class="attr">Data by CoinGecko API</span></h2>
+    <p class="sub">Most trending Solana pools on GeckoTerminal right now. Tail Score is computed live from each pool's own data — see the formula in any deep-dive.</p>
+    <div id="trending-body"><div class="alert loading">Loading trending pools…</div></div>
+  </section>
+
+  <section id="tab-fresh" class="tab-panel card hidden">
+    <h2>Fresh Launches <span class="attr">Data by CoinGecko API</span></h2>
+    <p class="sub">Newest Solana pools, youngest first. New pools are high-risk by nature — check liquidity vs FDV and the Tail Score before drawing conclusions.</p>
+    <div id="fresh-body"><div class="alert loading">Loading fresh pools…</div></div>
+  </section>
+
+  <section id="tab-search" class="tab-panel card hidden">
+    <h2>Token Deep-Dive <span class="attr">Data by CoinGecko API</span></h2>
+    <p class="sub">Search by token name, symbol, or mint address (e.g. a pump.fun mint). Click any pool row anywhere in the app for the same view.</p>
+    <div class="search-row">
+      <input id="search-input" type="text" placeholder="Token name, symbol, or mint address…" autocomplete="off">
+      <button id="search-btn" class="btn primary">Search</button>
+    </div>
+    <div id="search-results"></div>
+  </section>
+
+  <section id="tab-watchlist" class="tab-panel card hidden">
+    <h2>Watchlist <span class="attr">Data by CoinGecko API</span></h2>
+    <p class="sub">Saved in your browser (localStorage) only — nothing leaves your device. Prices refresh every 60s.</p>
+    <div id="watchlist-body"></div>
+  </section>
+
+  <section id="detail" class="card hidden">
+    <div class="detail-top">
+      <h2>Pool Deep-Dive <span class="attr">Data by CoinGecko API</span></h2>
+      <button id="detail-close" class="btn">✕ Close</button>
+    </div>
+    <div id="detail-body"></div>
+  </section>
+
+  <section class="card settings">
+    <h2>Settings</h2>
+    <p class="sub">TailScope is <strong>keyless</strong> — every feature works without an API key. If you hold a CoinGecko Analyst key, you may paste it here to raise rate limits. It is stored <strong>only in this browser's localStorage</strong>, sent only as a header to CoinGecko/GeckoTerminal, and never written to any file.</p>
+    <label class="key-row">CoinGecko API key (optional):
+      <input id="api-key-input" type="password" placeholder="Leave empty for keyless mode" autocomplete="off">
+    </label>
+    <p class="sub">Rate limits: public GeckoTerminal is generous; if you ever see a 429, the app backs off and tells you — it never shows invented numbers.</p>
+  </section>
+</main>
+
+<footer>
+  <p id="last-updated">Last updated —</p>
+  <p>TailScope — built for the Long Tail hackathon (CoinGecko API × Superteam), Analytics track. Data by CoinGecko API. Not financial advice. Token scores are informational only.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/tailScore.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
